@@ -29,3 +29,4 @@ Ubuntu Touch 24.04 (Halium 16) port for the Poco X3 Pro (vayu)
 * Unlocked bootloader;
 * `adb` and `fastboot` (Android platform-tools) on the host;
 * A USB cable and at least 50 % battery.
+<img width="520" height="1200" alt="screenshot20261127_182146094" src="https://github.com/user-attachments/assets/9349cab2-487a-4416-ab5c-1417686c986d" />
