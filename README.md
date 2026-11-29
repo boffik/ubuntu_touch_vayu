@@ -23,6 +23,7 @@ Ubuntu Touch 24.04 (Halium 16) port for the Poco X3 Pro (vayu)
 ## Требования / Requirements
 
 * Разблокированный загрузчик / unlocked bootloader;
+* тип файловой системы data - ext4 иначе не запустится ubuntu touch
 * `adb` и `fastboot` (Android platform-tools) на компьютере;
 * USB-кабель и заряд не ниже 50 %.
 
